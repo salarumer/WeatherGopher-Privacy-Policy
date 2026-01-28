@@ -8,22 +8,14 @@ WeatherGopher ("we," "our," or "us") is committed to protecting your privacy. Th
 
 ## Information We Collect
 
-### 1. Location Data (Optional)
-
-- **Purpose:** To provide weather information for your current location
-- **Type:** GPS coordinates from your device
-- **Collection Method:** Only when you explicitly grant location permission and choose to use the "Current Location" feature
-- **Storage:** Not stored on our servers; only used for immediate weather requests
-- **Important:** Location access is completely optional. You can use the full app by manually searching and selecting cities without ever granting location permission.
-
-### 2. City Selection
+### 1. City Selection
 
 - **Purpose:** To fetch weather data for your chosen locations
 - **Type:** City names and coordinates you manually select
 - **Collection Method:** You search for and select cities from worldwide locations
 - **Storage:** Saved locally on your device only; never transmitted to our servers
 
-### 3. User Preferences
+### 2. User Preferences
 
 Stored locally on your device:
 - Selected cities and their coordinates
@@ -37,7 +29,7 @@ Stored locally on your device:
 - Is never shared with third parties
 - Can be deleted by uninstalling the app
 
-### 4. Technical Information
+### 3. Technical Information
 
 Automatically Collected:
 - Device type and operating system version (iOS)
@@ -48,7 +40,7 @@ Automatically Collected:
 
 We use the collected information to:
 
-- Fetch accurate weather data for your selected or current location
+- Fetch accurate weather data for your selected cities
 - Display weather information in your preferred temperature unit
 - Remember your saved cities across app sessions
 - Provide timezone-accurate weather information
@@ -61,7 +53,7 @@ WeatherGopher integrates with the following third-party service:
 ### Apple WeatherKit
 
 - **Purpose:** To fetch accurate, real-time weather data for any location worldwide
-- **Data Shared:** Location coordinates (either from your device location or manually selected cities)
+- **Data Shared:** Location coordinates for cities you manually select
 - **Privacy Policy:** [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 - **Data Processing:** Apple processes weather requests according to their privacy standards
 - **Note:** Apple may use this data as described in their privacy policy
@@ -72,6 +64,7 @@ WeatherGopher does NOT integrate with:
 - Analytics platforms
 - Advertising networks
 - Social media trackers
+- Location services or GPS
 - Any other third-party services
 
 ## Data Storage and Security
@@ -96,30 +89,17 @@ WeatherGopher does NOT integrate with:
 - No authentication or login required
 - No user accounts means no account security risks
 
-## Location and Privacy
+## No Location Services
 
-### How Location Works
+**Important:** WeatherGopher does NOT use location services:
 
-**Important:** WeatherGopher's location access is OPTIONAL and works as follows:
+- No GPS access
+- No location permissions requested
+- No location tracking of any kind
+- No access to your device's location
+- All weather is based on cities you manually search and select
 
-**Without Location Permission:**
-- Search for any city worldwide
-- Add unlimited cities to your Home dashboard
-- View weather for any location you choose
-- Full app functionality with zero location tracking
-
-**With Location Permission:**
-- Optionally use "Current Location" feature in My City, Charts, and Forecast tabs
-- Location is only accessed when you explicitly use this feature
-- Location data is sent directly to Apple WeatherKit (not our servers)
-- No location history is stored or tracked
-
-### We Do NOT:
-- Access your location without explicit permission
-- Track your movements or location history
-- Store location data on any server
-- Share location data with anyone except Apple WeatherKit (for weather requests only)
-- Use location for advertising or analytics
+You have complete control - simply search for any city worldwide and add it to your dashboard.
 
 ## Data Sharing
 
@@ -127,14 +107,15 @@ WeatherGopher does NOT integrate with:
 - Sell your personal information to third parties
 - Share your data with advertisers
 - Track you across other apps or websites
-- Store your search history
+- Store your search history on servers
 - Create user profiles
 - Collect data for marketing purposes
 - Share data with data brokers
+- Access your location or GPS
 
 ### We MAY share:
 - Anonymous crash reports with Apple (standard iOS crash reporting)
-- The above data contains no personal identifiers or location information
+- The above data contains no personal identifiers
 
 ## No User Accounts
 
@@ -155,30 +136,27 @@ WeatherGopher does not knowingly collect information from children under the age
 
 You have complete control over your data:
 
-### Location Permission
-- Grant or revoke location access at any time in iOS Settings → WeatherGopher → Location
-- App works fully without location permission
+### Data Control
+- All data is stored locally on your device
+- View saved cities in the Home tab
+- View preferences in the Settings tab
+- No server-side data to access or control
 
 ### Data Deletion
 - All data is automatically deleted when you uninstall the app
 - Clear saved cities by deleting them individually in the Home tab
 - Reset preferences by changing them in the Settings tab
 
-### Data Access
-- All your data is stored locally on your device
-- View saved cities in the Home tab
-- View preferences in the Settings tab
-
 ### No Tracking
 - WeatherGopher does not track you in any way
 - No analytics or behavioral data collection
+- No location tracking
 - Complete privacy and anonymity
 
 ## Data Retention
 
-- **Location data:** Not retained (used only for immediate weather requests to Apple WeatherKit)
+- **Selected cities:** Stored on your device until you delete them or uninstall the app
 - **Weather cache:** Automatically deleted after 15 minutes
-- **Saved cities:** Stored until you delete them or uninstall the app
 - **User preferences:** Stored until you change them or uninstall the app
 - **No server data:** We don't retain any data on servers because we don't collect any
 
@@ -242,11 +220,11 @@ By using WeatherGopher, you consent to this Privacy Policy and agree to its term
 
 **What we collect:**
 - Cities you choose to track (stored on your device only)
-- Your location IF you grant permission and use that feature
 - Your app preferences (stored on your device only)
 
 **What we DON'T collect:**
 - Personal information (name, email, phone)
+- Your location or GPS data
 - Location history or tracking
 - Browsing behavior
 - Any data for advertising
@@ -254,17 +232,18 @@ By using WeatherGopher, you consent to this Privacy Policy and agree to its term
 
 **Who sees your data:**
 - Only you (everything is on your device)
-- Apple WeatherKit (only coordinates for weather requests)
+- Apple WeatherKit (only city coordinates you manually select for weather requests)
 - Nobody else
 
 **Your control:**
-- Use the app without location permission
+- Search and select any cities worldwide
 - Delete cities anytime
 - Uninstall = all data deleted
 - No account means no data breach risk
+- No location tracking whatsoever
 
 **Bottom line:**
-WeatherGopher is designed to be a weather app that respects your privacy completely. We don't collect, store, or share your personal information. Period.
+WeatherGopher is designed to be a weather app that respects your privacy completely. We don't collect, store, or share your personal information. No location tracking. Period.
 
 ---
 
